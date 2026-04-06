@@ -1,0 +1,11 @@
+# Core dependencies
+pymupdf
+pdfplumber
+sentence-transformers
+chromadb
+faiss-cpu
+streamlit
+ollama
+langchain
+llama-index
+PyYAML
